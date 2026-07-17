@@ -6,6 +6,8 @@ import { Toaster } from "sonner";
 import { Suspense } from "react";
 import PageLoader from "@/components/layouts/PageLoader";
 import ThemeProvider from "@/components/layouts/ThemeProvider";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
   return (
@@ -13,6 +15,9 @@ function App() {
       <ThemeProvider>
         <Suspense fallback={<PageLoader />}>
           <RouterProvider router={router} />
+
+          <Analytics />
+          <SpeedInsights />
         </Suspense>
         <Toaster
           position="bottom-right"
