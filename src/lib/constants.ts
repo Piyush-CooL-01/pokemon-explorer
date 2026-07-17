@@ -72,7 +72,7 @@ export const GENERATIONS = [
 ];
 
 export const TRENDING_POKEMON = [
-  25, 6, 94, 143, 150, 151, 448, 658, 778, 906, 1, 4, 7,
+  25, 6, 94, 143, 150, 151, 448, 658, 777, 906, 1, 4, 7,
 ];
 
 export const TYPE_CHART: Record<string, { weak: string[]; strong: string[] }> = {

@@ -10,7 +10,7 @@ import type {
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
 
 export const defaultSettings: AppSettings = {
-  theme: "dark",
+  theme: "light",
   gridSize: "md",
   viewMode: "grid",
   paginationMode: "classic",
