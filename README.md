@@ -1,6 +1,6 @@
 # Pokémon Explorer
 
-🌐 **Live Demo:** Coming Soon
+🌐 **Live Demo:** https://pokemon-explorer-green-nine.vercel.app/
 
 A modern Pokémon Explorer built with **React**, **TypeScript**, and **PokéAPI**. Search, filter, compare Pokémon, build your own team, and explore detailed Pokémon information through a clean and responsive interface.
 
